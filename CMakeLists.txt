@@ -107,7 +107,7 @@ endif()
 #############
 install(DIRECTORY include/ DESTINATION ${CATKIN_PACKAGE_INCLUDE_DESTINATION})
 
-install(TARGETS glim_ros rviz_viewer glim_rosnode glim_rosbag offline_viewer
+install(TARGETS glim_ros rviz_viewer glim_rosnode glim_rosbag
   ARCHIVE DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
   LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
